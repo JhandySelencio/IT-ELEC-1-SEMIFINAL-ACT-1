@@ -1,0 +1,175 @@
+html{
+    background: linear-gradient(to right, #00c6ff, #0072ff);
+    font-family: Arial;
+}
+
+.displayCon{
+    background-color: white;
+    color: #4070f4;
+    border: white 2px 3px;
+    border-radius: 12px;
+    margin: 0 auto;
+    padding: 40px;
+    width: 920px;
+    height: 690px;
+    text-align: center;
+    box-shadow: 5px 5px 10px #3052b1;
+    font-size: 22px;
+    overflow-y: auto;
+}
+
+.headInfoCon{
+    font-weight: bold;
+    padding: 12px;
+    display: inline-flex;
+    gap: 80px;
+}
+
+a{
+    color: #0072ff
+}
+
+label{
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.sidebar{ 
+    background-color: #f4f4f4; 
+    padding: 15px; 
+    border-radius: 5px; 
+    width: 25%;
+}
+
+.main-content{
+    padding: 15px;
+    width: 75%;
+    background-color: white;
+}
+
+button{
+    background-color: #0072ff;
+    border-radius: 4px;
+    border: #0072ff solid 2px;
+    height: 40px;
+    transition: .2s;
+    padding: 8px;
+    font-size: 18px;
+    font-weight: bold;
+    color: white;
+}
+
+button:hover{
+    background-color: white;
+    transition: .5s;
+    color: #0072ff;
+    border: #0072ff solid 2px;
+    font-size: 20px;
+}
+
+.noUserDisplay{
+    padding: 15px; 
+    border: 1px solid red; 
+    background-color: #ffe0e0;
+    color: red;
+}
+
+.userRowDisplay{
+    border: 1px solid #eee; 
+    padding: 10px; 
+    margin-bottom: 10px;
+}
+
+.card{ 
+    border: 1px solid #ddd; 
+    padding: 15px;
+    border-radius: 8px; 
+    margin-bottom: 20px; 
+    overflow: hidden; 
+}
+
+.card-header{ 
+    background-color: #f7f7f7; 
+    padding: 15px; border-bottom: 
+    2px solid #ddd; 
+}
+
+.card-footer{
+    background-color: #f7f7f7; 
+    padding: 15px; 
+    border-top: 1px solid #ddd; 
+    text-align: right;
+}
+
+.alert{
+    padding: 10px; 
+    margin-bottom: 10px; 
+    border-radius: 4px; 
+}
+
+.alert-success{
+    background-color: #d4edda; 
+    color: #155724; 
+    border: 1px solid #c3e6cb;
+}
+
+.alert-info{
+    background-color: #d1ecf1; 
+    color: #0c5460; 
+    border: 1px solid #bee5eb;
+}
+
+.profileView{
+    padding: 10px; 
+    line-height: 1.8;
+}
+
+a:hover{
+    padding: 4px;
+    font-size: 25px;
+    transition: .5s;
+}
+
+.galleryCon img:hover{
+    transform: scale(1.05);
+    box-shadow: 0 4px 12px rgba(255, 100, 100, 0.5);
+}
+
+#overHeadCon{
+    border-top: 4px solid #0072ff;
+}
+
+#overHeadCon-p{
+    margin-top: 20px;
+    color: #0072ff;
+}
+
+#overHeadCon2{
+    border-top: 4px solid #0072ff;
+    border-radius: 4px;
+    display: flex;
+}
+
+#hasBio{
+    color: green;
+}
+
+#noBio{
+    color: orange;
+}
+
+#emptyBio{
+    color: #6c757d;
+}
+
+#isActive{
+    background-color: #d4edda; 
+    color: #155724; 
+    border: 1px solid #bee5eb;
+}
+
+#isInactive{
+    background-color: #ffe0e0; 
+    color: Red; 
+    border: 1px solid #ffe0e0;
+}
